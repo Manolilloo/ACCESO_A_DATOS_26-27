@@ -1,0 +1,7 @@
+Ventajas e inconvenientes de JDBC:
+Lo bueno de JDBC es que usa el mismo código Java tanto para MySQL como para SQLite; solo cambiando el driver y la URL en config.properties ya te vale para los dos. Además, con PreparedStatement evitas la inyección SQL al usar interrogaciones y puedes manejar transacciones a mano con commit y rollback en el CSV o los traspasos.
+Lo malo es que toca escribir bastante código repetitivo para preparar consultas y pasar el ResultSet a objetos, aparte de tener que vigilar pequeñas diferencias de SQL entre motores, como AUTO_INCREMENT frente a AUTOINCREMENT o activar PRAGMA foreign_keys en SQLite, y acordarte de cerrar todo con try-with-resources.
+
+SQLite embebida vs MySQL servidor:
+SQLite no necesita instalar ni encender ningún servidor porque guarda toda la base de datos en un simple archivo .db, así que para pruebas o apps pequeñas es comodísima. Eso sí, no vale si hay varios usuarios escribiendo a la vez, no gestiona permisos y no tiene procedimientos almacenados.
+MySQL sí obliga a tener un servidor instalado y encendido con usuario y contraseña, pero aguanta muchas conexiones a la vez, gestiona usuarios, rinde mejor con muchos datos y soporta procedimientos almacenados.
