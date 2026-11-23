@@ -58,14 +58,18 @@ public class CsvService {
         } catch (IOException | NumberFormatException | SQLException e) {
             System.err.println("Error importando CSV, haciendo rollback: " + e.getMessage());
             if (conn != null) {
-                try { conn.rollback(); } catch (SQLException ex) {}
+                try {
+                    conn.rollback();
+                } catch (SQLException ex) {
+                }
             }
         } finally {
             if (conn != null) {
                 try {
                     conn.setAutoCommit(true);
                     conn.close();
-                } catch (SQLException e) {}
+                } catch (SQLException e) {
+                }
             }
         }
     }

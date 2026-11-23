@@ -1,0 +1,28 @@
+INFORME DEL CONCESIONARIO
+-------------------------
+Total de coches: 6
+
+COCHES AGRUPADOS POR MARCA
+-------------------------
+
+Marca: Renault
+- 1234ABC | Clio
+
+Marca: Ford
+- 5678DEF | Focus
+
+Marca: Volkswagen
+- 9012GHI | Golf
+
+Marca: Seat
+- 3456JKL | Ibiza
+
+Marca: Peugeot
+- 7890MNP | 208
+
+Marca: Toyota
+- 1122QRS | Yaris
+
+EXTRA MÁS REPETIDO
+------------------
+Climatizador: 2 veces

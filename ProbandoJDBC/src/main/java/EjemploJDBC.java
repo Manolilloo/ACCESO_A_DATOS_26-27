@@ -10,17 +10,21 @@ import java.sql.Statement;
 
 public class EjemploJDBC {
 
-    private static final String URL = "jdbc:mysql://localhost:3306/mi_bbddd_demo";
-    private static final String USER = "root";
-    private static final String PASSWORD = "root";
+    private static final String URL = "jdbc:mysql://localhost:3306/mi_bbdd_demo";
+    private static final String USER = "usuario";
+    private static final String PASSWORD = "usuario";
 
     public static void main(String[] args) {
         String sqlDropUsuarios = "DROP TABLE IF EXISTS usuarios";
         String sqlCreateUsuarios = "CREATE TABLE usuarios (" +
-                "id INT AUTO_INCREMENT PRIMARY KEY" +
-                "nombre VARCHAR(100) NOT NULL" +
+                "id INT AUTO_INCREMENT PRIMARY KEY," +
+                "nombre VARCHAR(100) NOT NULL," +
                 "email VARCHAR(100) NOT NULL UNIQUE" +
                 ")";
+
+        String sqlInsertUsuario = "INSERT INTO usuarios (nombre, email) VALUES (?,?)";
+
+        String sqlSelect = "";
         try (Connection connection = DriverManager.getConnection(URL, USER, PASSWORD);
              Statement statement = connection.createStatement()) {
 

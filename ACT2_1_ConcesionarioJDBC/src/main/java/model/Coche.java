@@ -12,7 +12,8 @@ public class Coche {
     private double precio;
     private Integer idPropietario;
 
-    public Coche() {}
+    public Coche() {
+    }
 
     public Coche(String matricula, String marca, String modelo, String extras, double precio, Integer idPropietario) {
         this.matricula = matricula;
@@ -23,18 +24,53 @@ public class Coche {
         this.idPropietario = idPropietario;
     }
 
-    public String getMatricula() { return matricula; }
-    public void setMatricula(String matricula) { this.matricula = matricula; }
-    public String getMarca() { return marca; }
-    public void setMarca(String marca) { this.marca = marca; }
-    public String getModelo() { return modelo; }
-    public void setModelo(String modelo) { this.modelo = modelo; }
-    public String getExtras() { return extras; }
-    public void setExtras(String extras) { this.extras = extras; }
-    public double getPrecio() { return precio; }
-    public void setPrecio(double precio) { this.precio = precio; }
-    public Integer getIdPropietario() { return idPropietario; }
-    public void setIdPropietario(Integer idPropietario) { this.idPropietario = idPropietario; }
+    public String getMatricula() {
+        return matricula;
+    }
+
+    public void setMatricula(String matricula) {
+        this.matricula = matricula;
+    }
+
+    public String getMarca() {
+        return marca;
+    }
+
+    public void setMarca(String marca) {
+        this.marca = marca;
+    }
+
+    public String getModelo() {
+        return modelo;
+    }
+
+    public void setModelo(String modelo) {
+        this.modelo = modelo;
+    }
+
+    public String getExtras() {
+        return extras;
+    }
+
+    public void setExtras(String extras) {
+        this.extras = extras;
+    }
+
+    public double getPrecio() {
+        return precio;
+    }
+
+    public void setPrecio(double precio) {
+        this.precio = precio;
+    }
+
+    public Integer getIdPropietario() {
+        return idPropietario;
+    }
+
+    public void setIdPropietario(Integer idPropietario) {
+        this.idPropietario = idPropietario;
+    }
 
     @Override
     public String toString() {
